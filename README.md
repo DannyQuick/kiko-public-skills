@@ -37,7 +37,7 @@ Then ask Claude for the job in plain words, for example "is this creator a good 
 
 ## Terms
 
-Free to use and adapt, including at work. Keep the attribution line in each skill if you share it onward. Provided as is, with no warranty. Nothing here is legal advice.
+MIT licence, see [LICENSE](LICENSE). Free to use, adapt and share, including at work; keep the copyright notice when you pass a skill on. Provided as is, with no warranty. Nothing here is legal advice.
 
 ## Questions
 
